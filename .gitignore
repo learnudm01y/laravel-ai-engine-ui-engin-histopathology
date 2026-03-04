@@ -1,0 +1,72 @@
+/.phpunit.cache
+/node_modules
+/public/build
+/public/hot
+/public/storage
+/storage/*.key
+/vendor
+.env
+.env.backup
+.env.production
+.phpunit.result.cache
+Homestead.json
+Homestead.yaml
+auth.json
+npm-debug.log
+yarn-error.log
+/.fleet
+/.idea
+/.vscode
+
+# ============================================================
+# HISTO-AI-ENGINE — Large Binary & Weight Files
+# ============================================================
+
+# Model weights (PyTorch, SafeTensors, ONNX, etc.)
+**/*.pth
+**/*.pt
+**/*.bin
+**/*.ckpt
+**/*.safetensors
+**/*.pkl
+**/*.pickle
+**/*.onnx
+**/*.h5
+
+# Whole Slide Images (WSI) — extremely large
+**/*.svs
+**/*.ndpi
+**/*.tiff
+**/*.tif
+**/*.mrxs
+**/*.scn
+**/*.vms
+**/*.vmu
+**/*.svslide
+**/*.bif
+**/*.czi
+**/*.qptiff
+
+# Weight / HuggingFace cache directories
+HISTO-AI-ENGINE/TITAN/weights/
+HISTO-AI-ENGINE/TITAN/model_weights/
+HISTO-AI-ENGINE/TITAN/TITAN_CORE_OUTPUT/
+HISTO-AI-ENGINE/TITAN/build_work/
+HISTO-AI-ENGINE/TITAN/dist/
+HISTO-AI-ENGINE/TITAN/logs/
+HISTO-AI-ENGINE/TITAN/experiments/
+HISTO-AI-ENGINE/TITAN/evaluation_results/
+HISTO-AI-ENGINE/TITAN/photos for test/
+HISTO-AI-ENGINE/TITAN/__pycache__/
+HISTO-AI-ENGINE/TITAN/**/__pycache__/
+HISTO-AI-ENGINE/TITAN/*.egg-info/
+HISTO-AI-ENGINE/TITAN/.venv/
+HISTO-AI-ENGINE/TITAN/venv/
+
+# Large generated / cached files
+**/*.log
+**/web_uploads/
+**/web_outputs/
+**/tmp/
+**/temp/
+**/.ipynb_checkpoints/

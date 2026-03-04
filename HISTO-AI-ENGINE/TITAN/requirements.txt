@@ -1,0 +1,14 @@
+torch>=2.0
+torchvision
+timm
+openslide-python
+opencv-python
+pillow
+matplotlib
+scikit-image
+segmentation-models-pytorch
+albumentations
+tqdm
+scipy
+scikit-learn
+einops

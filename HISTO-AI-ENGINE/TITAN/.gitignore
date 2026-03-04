@@ -1,0 +1,114 @@
+# ============================================================
+# TITAN Clinical AI — .gitignore  (v2 — Cloud-Ready)
+# ============================================================
+# RULE: Only SOURCE CODE goes to GitHub.
+# Weights / WSIs / caches go directly to Google Cloud Storage.
+# ============================================================
+
+# ── Model Weight & Checkpoint Files ─────────────────────────
+*.pth
+*.pt
+*.bin
+*.ckpt
+*.safetensors
+*.pkl
+*.pickle
+*.onnx
+
+# ── Whole Slide Images (WSI) — multi-GB each ─────────────────
+*.svs
+*.ndpi
+*.tiff
+*.tif
+*.mrxs
+*.scn
+*.vms
+*.vmu
+*.svslide
+*.bif
+*.czi
+*.qptiff
+*.btf
+
+# ── HDF5 Feature Cache ───────────────────────────────────────
+*.h5
+*.hdf5
+
+# ── Weight & HuggingFace Cache Directories ──────────────────
+weights/
+model_weights/
+**/local_saved/
+**/.locks/
+**/models--*/
+
+# ── Large Output / Feature Folders ──────────────────────────
+TITAN_CORE_OUTPUT/
+TITAN_CORE/
+experiments/
+evaluation_results/
+**/features/h5_files/
+**/features/pt_files/
+**/patches/
+
+# ── Build Artifacts ─────────────────────────────────────────
+build/
+build_work/
+dist/
+__pycache__/
+**/__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.spec
+*.egg-info/
+*.egg
+.eggs/
+titan.egg-info/
+
+# ── Python Virtual Environments ─────────────────────────────
+venv/
+env/
+.venv/
+.env
+
+# ── IDE / OS Files ──────────────────────────────────────────
+.vscode/
+.idea/
+*.DS_Store
+Thumbs.db
+desktop.ini
+
+# ── Logs & Temp ─────────────────────────────────────────────
+logs/
+*.log
+tmp/
+temp/
+
+# ── Auto-generated JSON Results ─────────────────────────────
+evaluation_results.json
+evaluation_results/
+model_analysis_report.json
+
+# ── Test Slide Folders ──────────────────────────────────────
+photos for test/
+datasets/
+
+# ── Web API Runtime Folders ─────────────────────────────────
+web_uploads/
+web_outputs/
+
+# ── Jupyter Checkpoints ─────────────────────────────────────
+.ipynb_checkpoints/
+notebooks/.ipynb_checkpoints/
+
+# ── Large Binary Assets ─────────────────────────────────────
+assets/*.png
+assets/*.jpg
+assets/*.ico
+assets/*.gif
+
+# ── PDF / Documents ─────────────────────────────────────────
+*.pdf
+
+# ── Local scratch folders ────────────────────────────────────
+help you/

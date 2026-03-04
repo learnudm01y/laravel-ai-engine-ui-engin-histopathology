@@ -1,0 +1,37 @@
+# GUI Application Requirements
+# =============================
+# Install with: pip install -r requirements_gui.txt
+
+# Core requirements (from base requirements.txt)
+torch>=2.0
+torchvision
+timm
+openslide-python
+opencv-python
+pillow
+matplotlib
+scikit-image
+tqdm
+scipy
+scikit-learn
+einops
+pyyaml
+
+# Transformers for TITAN
+transformers>=4.30.0
+
+# SAM (Segment Anything Model)
+git+https://github.com/facebookresearch/segment-anything.git
+
+# GUI Framework
+PyQt5>=5.15.0
+PyQt5-Qt5>=5.15.0
+PyQt5-sip>=12.0.0
+
+# Build to EXE
+pyinstaller>=5.0.0
+pyinstaller-hooks-contrib
+
+# Additional utilities
+numpy>=1.21.0
+pandas
